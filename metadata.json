@@ -1,0 +1,6 @@
+{
+  "name": "APEX Alpha Quantitative Trading Engine",
+  "description": "Institutional-grade algorithmic trading platform with multi-factor technical confluence models, automated risk controls, live market telemetry, and AI Copilot intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
